@@ -16,4 +16,4 @@ Simple Python Tkinter GUI to demonstrate the features of this project in visual 
 
 | User Details | Product Review & Rating |
 | :---: | :---: |
-| ![User Details](screenshots/home-dark.png) | ![Product Review & Rating](screenshots/review-sample-dark.png) |
+| ![User Details](screenshots/home-dark.png) | ![Product Review & Rating](screenshots/review-dark.png) |
