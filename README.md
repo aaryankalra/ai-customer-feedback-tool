@@ -6,4 +6,4 @@ Simple Python Tkinter GUI to demonstrate the features of this project in visual 
 
 | User Details | Product Review & Rating |
 | :---: | :---: |
-| !(screenshots/home-light.png) | !(screenshots/review-sample-light.png) |
+| ![screenshots/home-light.png] | ![screenshots/review-sample-light.png] |
